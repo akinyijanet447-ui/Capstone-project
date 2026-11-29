@@ -3,11 +3,10 @@ Question 2: A project on optimizing delivery routes for a Food Delivery Service
 (Optimization and Data Analysis)
 
 Group members: 
-
- JANET JUMA - 676094
- MILAN NJAGE - 676432
- JOY MWANIKI - 676180
- ISAAC MWANGI - 676296
+1. JANET JUMA - 676094
+2. MILAN NJAGE - 676432
+3. JOY MWANIKI - 676180
+4. ISAAC MWANGI - 676296
 
 WHAT THIS SCRIPT DOES
    1. Acquires delivery data (synthetic, Nairobi area) and cleans it.
